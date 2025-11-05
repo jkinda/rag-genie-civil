@@ -1,0 +1,50 @@
+# Système RAG Génie Civil - Dépendances Python
+# 100% Open Source - Optimisé pour CPU
+# Python 3.9+
+
+# === CORE RAG COMPONENTS ===
+sentence-transformers==2.2.2  # Embeddings (Apache 2.0)
+chromadb==0.4.18             # Base vectorielle (Apache 2.0)
+transformers==4.35.2         # Modèles HuggingFace (Apache 2.0)
+
+# === PDF PROCESSING ===
+PyPDF2==3.0.1               # Extraction PDF (BSD)
+pdfplumber==0.10.3          # Alternative PDF (MIT)
+python-docx==1.1.0          # Support DOCX (MIT)
+
+# === WEB SCRAPING ===
+beautifulsoup4==4.12.2      # Parsing HTML (MIT)
+requests==2.31.0            # HTTP (Apache 2.0)
+lxml==4.9.3                 # Parser XML/HTML (BSD)
+
+# === DATA PROCESSING ===
+pandas==2.1.3               # Manipulation données (BSD)
+numpy==1.24.3               # Calculs numériques (BSD)
+tqdm==4.66.1                # Barres de progression (MIT)
+
+# === WEB INTERFACE ===
+gradio==4.8.0               # Interface utilisateur (Apache 2.0)
+fastapi==0.104.1            # API REST (MIT)
+uvicorn==0.24.0             # Serveur ASGI (BSD)
+
+# === LLM INTEGRATION ===
+ollama-python==0.1.6        # Client Ollama (MIT)
+
+# === UTILITIES ===
+python-dotenv==1.0.0        # Variables environnement (BSD)
+pyyaml==6.0.1               # Configuration YAML (MIT)
+jsonlines==4.0.0            # Traitement JSONL (BSD)
+
+# === EVALUATION ===
+scikit-learn==1.3.2         # Métriques ML (BSD)
+rouge-score==0.1.2          # Métriques texte (Apache 2.0)
+
+# === OPTIONAL: ADVANCED FEATURES ===
+# langchain==0.0.340        # Framework RAG (MIT)
+# llama-cpp-python==0.2.20  # LLM C++ optimisé (MIT)
+# faiss-cpu==1.7.4          # Alternative ChromaDB (MIT)
+
+# === DEVELOPMENT ===
+pytest==7.4.3               # Tests (MIT)
+black==23.11.0              # Formatage code (MIT)
+flake8==6.1.0               # Linting (MIT)

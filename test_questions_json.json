@@ -1,0 +1,372 @@
+{
+  "metadata": {
+    "dataset_name": "Évaluation Système RAG Génie Civil",
+    "version": "1.0",
+    "created_date": "2025-11-05",
+    "total_questions": 20,
+    "domains": [
+      "béton_armé",
+      "charges_structures",
+      "fondations",
+      "parasismique",
+      "contrôle_qualité"
+    ]
+  },
+  
+  "test_questions": [
+    {
+      "id": "Q001",
+      "domain": "béton_armé",
+      "difficulty": "intermediate",
+      "question": "Quelles sont les charges permanentes à considérer dans le calcul d'une dalle selon l'Eurocode 1?",
+      "expected_sources": [
+        "eurocode_1.pdf",
+        "guide_calcul_dalles.pdf"
+      ],
+      "expected_concepts": [
+        "poids propre",
+        "revêtements",
+        "cloisons légères",
+        "charges fixes"
+      ],
+      "reference_answer": "Les charges permanentes comprennent le poids propre de la dalle, les revêtements de sol, les cloisons légères et tous les équipements fixes."
+    },
+    
+    {
+      "id": "Q002",
+      "domain": "béton_armé",
+      "difficulty": "advanced",
+      "question": "Comment dimensionner une poutre en béton armé en flexion simple selon l'Eurocode 2?",
+      "expected_sources": [
+        "eurocode_2.pdf",
+        "bael.pdf"
+      ],
+      "expected_concepts": [
+        "moment fléchissant",
+        "section d'acier",
+        "ELU",
+        "pivot A",
+        "moment résistant"
+      ],
+      "reference_answer": "Le dimensionnement nécessite le calcul du moment résistant réduit, la vérification aux ELU, et le calcul des sections d'acier nécessaires."
+    },
+    
+    {
+      "id": "Q003",
+      "domain": "fondations",
+      "difficulty": "intermediate",
+      "question": "Quels sont les critères de choix entre une fondation superficielle et une fondation profonde?",
+      "expected_sources": [
+        "eurocode_7.pdf",
+        "guide_fondations.pdf"
+      ],
+      "expected_concepts": [
+        "capacité portante",
+        "tassement",
+        "profondeur du bon sol",
+        "charge de l'ouvrage"
+      ],
+      "reference_answer": "Le choix dépend de la capacité portante du sol, de la profondeur du bon sol, des charges de l'ouvrage et des tassements admissibles."
+    },
+    
+    {
+      "id": "Q004",
+      "domain": "béton_armé",
+      "difficulty": "basic",
+      "question": "Quelle est la résistance caractéristique du béton C25/30?",
+      "expected_sources": [
+        "eurocode_2.pdf"
+      ],
+      "expected_concepts": [
+        "25 MPa",
+        "cylindre",
+        "30 MPa",
+        "cube",
+        "résistance caractéristique"
+      ],
+      "reference_answer": "Le béton C25/30 a une résistance caractéristique de 25 MPa sur cylindre et 30 MPa sur cube."
+    },
+    
+    {
+      "id": "Q005",
+      "domain": "charges_structures",
+      "difficulty": "intermediate",
+      "question": "Comment calculer les charges d'exploitation pour un bâtiment d'habitation?",
+      "expected_sources": [
+        "eurocode_1.pdf"
+      ],
+      "expected_concepts": [
+        "catégorie d'usage",
+        "charge uniformément répartie",
+        "2 kN/m²",
+        "charge concentrée"
+      ],
+      "reference_answer": "Pour les habitations (catégorie A), l'EC1 préconise 1,5 à 2 kN/m² selon le type de pièce."
+    },
+    
+    {
+      "id": "Q006",
+      "domain": "béton_armé",
+      "difficulty": "advanced",
+      "question": "Comment calculer le ferraillage d'une section rectangulaire en flexion simple à l'ELU?",
+      "expected_sources": [
+        "eurocode_2.pdf",
+        "bael.pdf"
+      ],
+      "expected_concepts": [
+        "moment réduit",
+        "alpha",
+        "section d'acier tendus",
+        "position de l'axe neutre"
+      ],
+      "reference_answer": "On calcule le moment réduit μ, on détermine α, puis la section d'acier As = M/(fyd×z) où z est le bras de levier."
+    },
+    
+    {
+      "id": "Q007",
+      "domain": "fondations",
+      "difficulty": "intermediate",
+      "question": "Quelle est la profondeur minimale hors gel pour des fondations superficielles?",
+      "expected_sources": [
+        "dtu_13.pdf",
+        "eurocode_7.pdf"
+      ],
+      "expected_concepts": [
+        "profondeur hors gel",
+        "zone climatique",
+        "0,50 m minimum",
+        "protection contre le gel"
+      ],
+      "reference_answer": "En France, la profondeur minimale hors gel varie de 0,50 m à 1,00 m selon la zone climatique."
+    },
+    
+    {
+      "id": "Q008",
+      "domain": "parasismique",
+      "difficulty": "advanced",
+      "question": "Quelles sont les dispositions constructives parasismiques pour les poteaux selon l'Eurocode 8?",
+      "expected_sources": [
+        "eurocode_8.pdf"
+      ],
+      "expected_concepts": [
+        "cadres",
+        "épingles",
+        "zone critique",
+        "confinement",
+        "ductilité"
+      ],
+      "reference_answer": "Les poteaux doivent avoir des cadres et épingles rapprochés dans les zones critiques pour assurer le confinement et la ductilité."
+    },
+    
+    {
+      "id": "Q009",
+      "domain": "béton_armé",
+      "difficulty": "basic",
+      "question": "Quelle est l'enrobage minimal des armatures dans un élément en béton armé?",
+      "expected_sources": [
+        "eurocode_2.pdf"
+      ],
+      "expected_concepts": [
+        "enrobage nominal",
+        "classe d'exposition",
+        "25 mm",
+        "30 mm",
+        "protection des aciers"
+      ],
+      "reference_answer": "L'enrobage minimal dépend de la classe d'exposition, généralement 25 à 40 mm pour assurer la durabilité."
+    },
+    
+    {
+      "id": "Q010",
+      "domain": "charges_structures",
+      "difficulty": "intermediate",
+      "question": "Comment prendre en compte les charges de neige selon l'Eurocode 1?",
+      "expected_sources": [
+        "eurocode_1.pdf"
+      ],
+      "expected_concepts": [
+        "zone de neige",
+        "altitude",
+        "charge caractéristique",
+        "coefficient de forme"
+      ],
+      "reference_answer": "La charge de neige dépend de la zone géographique, de l'altitude et de la forme de la toiture."
+    },
+    
+    {
+      "id": "Q011",
+      "domain": "béton_armé",
+      "difficulty": "advanced",
+      "question": "Comment vérifier l'effort tranchant dans une poutre en béton armé?",
+      "expected_sources": [
+        "eurocode_2.pdf"
+      ],
+      "expected_concepts": [
+        "VRd,c",
+        "armatures transversales",
+        "bielles de compression",
+        "cisaillement"
+      ],
+      "reference_answer": "On vérifie VEd ≤ VRd,c pour le béton seul, sinon on dimensionne les armatures transversales."
+    },
+    
+    {
+      "id": "Q012",
+      "domain": "fondations",
+      "difficulty": "advanced",
+      "question": "Comment calculer la capacité portante d'une fondation superficielle selon la théorie de Terzaghi?",
+      "expected_sources": [
+        "mecanique_sols.pdf",
+        "fondations.pdf"
+      ],
+      "expected_concepts": [
+        "facteurs de portance",
+        "cohésion",
+        "angle de frottement",
+        "surcharge",
+        "largeur de fondation"
+      ],
+      "reference_answer": "La formule de Terzaghi utilise les facteurs Nc, Nq et Nγ en fonction de l'angle de frottement du sol."
+    },
+    
+    {
+      "id": "Q013",
+      "domain": "contrôle_qualité",
+      "difficulty": "intermediate",
+      "question": "Quels sont les essais de contrôle obligatoires pour le béton frais sur chantier?",
+      "expected_sources": [
+        "fascicule_65.pdf",
+        "nf_en_206.pdf"
+      ],
+      "expected_concepts": [
+        "affaissement au cône",
+        "température",
+        "consistance",
+        "éprouvettes"
+      ],
+      "reference_answer": "Les essais incluent l'affaissement au cône d'Abrams, la mesure de température et la confection d'éprouvettes pour résistance."
+    },
+    
+    {
+      "id": "Q014",
+      "domain": "parasismique",
+      "difficulty": "intermediate",
+      "question": "Quelle est la classe de ductilité DCM selon l'Eurocode 8?",
+      "expected_sources": [
+        "eurocode_8.pdf"
+      ],
+      "expected_concepts": [
+        "ductilité moyenne",
+        "coefficient de comportement",
+        "dispositions constructives"
+      ],
+      "reference_answer": "La classe DCM (Ductility Class Medium) correspond à une ductilité moyenne avec coefficient de comportement intermédiaire."
+    },
+    
+    {
+      "id": "Q015",
+      "domain": "béton_armé",
+      "difficulty": "basic",
+      "question": "Qu'est-ce que l'État Limite Ultime (ELU)?",
+      "expected_sources": [
+        "eurocode_2.pdf",
+        "bael.pdf"
+      ],
+      "expected_concepts": [
+        "sécurité structurale",
+        "résistance",
+        "rupture",
+        "équilibre"
+      ],
+      "reference_answer": "L'ELU correspond aux situations où la résistance de la structure est atteinte, associées à la sécurité des personnes."
+    },
+    
+    {
+      "id": "Q016",
+      "domain": "charges_structures",
+      "difficulty": "advanced",
+      "question": "Comment calculer l'action du vent sur un bâtiment selon l'Eurocode 1?",
+      "expected_sources": [
+        "eurocode_1.pdf"
+      ],
+      "expected_concepts": [
+        "pression dynamique",
+        "coefficients aérodynamiques",
+        "zone de vent",
+        "hauteur",
+        "rugosité"
+      ],
+      "reference_answer": "Le calcul nécessite la vitesse de référence du vent, les coefficients de pression et la surface exposée."
+    },
+    
+    {
+      "id": "Q017",
+      "domain": "fondations",
+      "difficulty": "intermediate",
+      "question": "Quand faut-il prévoir des longrines de liaison entre les fondations?",
+      "expected_sources": [
+        "dtu_13.pdf",
+        "eurocode_8.pdf"
+      ],
+      "expected_concepts": [
+        "zone sismique",
+        "sol médiocre",
+        "rigidification",
+        "liaison"
+      ],
+      "reference_answer": "Les longrines sont obligatoires en zone sismique et recommandées sur sols hétérogènes pour rigidifier."
+    },
+    
+    {
+      "id": "Q018",
+      "domain": "béton_armé",
+      "difficulty": "advanced",
+      "question": "Comment dimensionner un poteau en compression simple avec flambement?",
+      "expected_sources": [
+        "eurocode_2.pdf"
+      ],
+      "expected_concepts": [
+        "élancement",
+        "longueur de flambement",
+        "effort normal résistant",
+        "section réduite"
+      ],
+      "reference_answer": "On calcule l'élancement λ, puis on applique les coefficients de réduction selon l'EC2 pour obtenir NRd."
+    },
+    
+    {
+      "id": "Q019",
+      "domain": "contrôle_qualité",
+      "difficulty": "intermediate",
+      "question": "Quelle est la résistance minimale du béton pour décoffrage?",
+      "expected_sources": [
+        "fascicule_65.pdf",
+        "nf_en_206.pdf"
+      ],
+      "expected_concepts": [
+        "résistance au décoffrage",
+        "maturité",
+        "5 MPa",
+        "12 MPa selon élément"
+      ],
+      "reference_answer": "La résistance minimale varie de 5 MPa pour surfaces verticales à 12 MPa pour éléments porteurs."
+    },
+    
+    {
+      "id": "Q020",
+      "domain": "parasismique",
+      "difficulty": "advanced",
+      "question": "Comment calculer l'accélération sismique de calcul selon l'Eurocode 8?",
+      "expected_sources": [
+        "eurocode_8.pdf"
+      ],
+      "expected_concepts": [
+        "accélération de référence",
+        "coefficient de sol",
+        "coefficient d'importance",
+        "spectre de réponse"
+      ],
+      "reference_answer": "L'accélération de calcul = accélération de référence × coefficient de sol × coefficient d'importance."
+    }
+  ]
+}
